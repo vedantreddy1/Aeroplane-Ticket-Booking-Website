@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+      <style>
+      /* body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    } */
+*{
+    margin: 0;
+    padding: 0;
+}
+.loginMainCont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #6c7b91, #d7c2f3);
+  font-family: "Poppins", sans-serif;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 50px 60px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 380px;
+  text-align: center;
+  color:  #333;
+  animation: fadeIn 0.6s ease-in-out;
+   border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.login-container h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+   color: #3b3b3b;
+}
+
+.login-container label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: 600;
+  color: #4b4b4b;
+}
+
+.login-container input[type="email"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.95);
+ color: #333;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.login-container input[type="email"]:focus,
+.login-container input[type="password"]:focus {
+   border-color: #8ea6e2;
+  box-shadow: 0 0 6px rgba(142, 166, 226, 0.4);
+  transform: scale(1.02);
+}
+
+.login-container input[type="submit"] {
+  width: 100%;
+  background: linear-gradient(135deg, #8ea6e2, #b49fdc);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.login-container a{
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  transition:  0.5s ease;
+    color: #6c63ff;
+}
+.login-container a:hover{
+    color: #4a3fe3;
+  transform: scale(1.05)
+}
+
+.login-container input[type="submit"]:hover {
+  background: linear-gradient(135deg, #7c92d7, #a785e6);
+  transform: scale(1.05);
+}
+
+.error {
+    color: #ff6b6b;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Subtle fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+    </style>
+</head>
+<body>
+    <!-- -----------------------------------LOGIN PAGE------------------------------------- -->
+
+  <!-- <p class="error"></p>
+    Email : <input type="email" name="" id="loginEmail" /><br /><br>
+    Password : <input type="password" name="" id="loginPass" /><br /><br>
+    <input type="submit" value="Login"  onclick="return Login()" />
+
+     -->
+
+<div class="loginMainCont">
+       <div class="login-container">
+    <h2>Welcome Back 👋</h2>
+    <p class="error"></p>
+    <label>Email</label>
+    <input type="email" id="loginEmail" placeholder="Enter your email" /><br>
+    <label>Password</label>
+    <input type="password" id="loginPass" placeholder="Enter your password" /><br>
+    <input type="submit" value="Login" onclick="return Login()" /><br><br>
+    <p class="" style="color: red;">
+      Don't you have an account ?  <br><br>
+    <a href="SignUp.html">Sign-Up</a>
+</p>
+  </div>
+  </div>
+ <!-- --------------------------------------------------------------------------------- -->
+
+
+    <script src="Auth.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

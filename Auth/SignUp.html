@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        background: linear-gradient(135deg, #a2c2e6, #e6d5f7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .signup-container {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(15px);
+        border-radius: 25px;
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+        width: 400px;
+        padding: 40px 50px;
+        text-align: center;
+        animation: fadeIn 0.8s ease-in-out;
+        margin-top: 100px;
+      }
+
+      .signup-container h2 {
+        margin-bottom: 25px;
+        color: #333;
+        font-size: 2rem;
+      }
+
+      .signup-container label {
+        display: block;
+        text-align: left;
+        font-weight: 600;
+        margin: 10px 0 5px;
+        color: #444;
+      }
+
+      .signup-container input {
+        width: 100%;
+        padding: 12px 15px;
+        margin-bottom: 18px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        font-size: 15px;
+        outline: none;
+        transition: 0.3s;
+        background-color: #fff;
+      }
+
+      .signup-container input:focus {
+        border-color: #7c88ff;
+        box-shadow: 0 0 8px rgba(124, 136, 255, 0.3);
+        transform: scale(1.02);
+      }
+
+      .signup-container input[type="submit"] {
+        background: linear-gradient(135deg, #7c88ff, #a77cf5);
+        color: white;
+        border: none;
+        border-radius: 25px;
+        padding: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s ease;
+        margin-top: 10px;
+      }
+
+      .signup-container input[type="submit"]:hover {
+        background: linear-gradient(135deg, #6a77f0, #935ee6);
+        transform: scale(1.05);
+      }
+
+      .signup-container p {
+        color: #ff4d4d;
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+
+      .footer-text {
+        font-size: 14px;
+        margin-top: 10px;
+        color: #555;
+      }
+
+      .footer-text a {
+        color: #6a63ff;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+
+      .footer-text a:hover {
+        color: #483de0;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 480px) {
+        .signup-container {
+          width: 90%;
+          padding: 30px 25px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="signup-container">
+      <h2>Create Account ✨</h2>
+      <p id="error"></p>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" placeholder="Enter your phone number" />
+
+      <label for="pass">Password</label>
+      <input type="password" id="pass" placeholder="Create a password" />
+
+      <label for="cpass">Confirm Password</label>
+      <input type="password" id="cpass" placeholder="Re-enter your password" />
+
+      <input type="submit" value="Sign Up" onclick="Signup()" />
+
+      <p class="footer-text">
+        Already have an account? <a href="Login.html">Login here</a>
+      </p>
+    </div>
+
+    <script src="Auth.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  </body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../Style/Home.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  
+  </head>
+
+  <body onload="checkSignUp();checkLogin()">
+    <!-- Header -->
+
+    <header>
+      <div class="header">
+        <div class="logo"><h3>✈️FLYHIGH</h3></div>
+        <nav>
+          <ul>
+            <li data-aos="fade-down" data-aos-duration="1200">
+              <a href="#">Home</a>
+            </li>
+            <li data-aos="fade-down" data-aos-duration="1400">
+              <a href="#">Book Flight</a>
+            </li>
+            <li data-aos="fade-down" data-aos-duration="1600">
+              <a href="Booking.html">My Bookings</a>
+            </li>
+            <li data-aos="fade-down" data-aos-duration="1800">
+              <a href="#">Offers</a>
+            </li>
+            <li data-aos="fade-down" data-aos-duration="2000">
+              <a href="#">Contact</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="login" onclick="Logout()">
+        Logout 
+        </button>
+      </div>
+    </header>
+    <section>
+      <div class="section">
+        <div class="container">
+          <h1 class="container-heading">FLY ANYWHERE, ANYTIME✈️</h1>
+        </div>
+        <!-- SEARCH SECTION -->
+        <section class="search-section" id="search-section">
+          <div class="search-card">
+            <h2>Book Your Flight ✈️</h2>
+            <div class="search-row">
+              <div class="input-group">
+                <label for="from">From</label>
+                <select id="from" required>
+                  <option value="">Select Departure</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="to">To</label>
+                <select id="to">
+                  <option value="">Select Destination</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="search-row">
+              <div class="input-group">
+                <label for="depDate">Departure Date</label>
+                <input type="date" id="depDate" required/>
+              </div>
+
+              <div class="input-group">
+                <label for="retDate">Return Date</label>
+                <input type="date" id="retDate" />
+              </div>
+            </div>
+
+            <div class="search-row">
+              <div class="input-group">
+                <label for="passengerNum">Passengers</label>
+                <input
+                  type="number"
+                  id="passengerNum"
+                  min="1"
+                  value="1"
+                  placeholder="1"
+                />
+              </div>
+
+              <div class="input-group">
+                <label for="search">Search Flights</label>
+                <input
+                  type="search"
+                  id="search"
+                  placeholder="e.g., Indigo, Air India..."
+                />
+              </div>
+            </div>
+
+            <div class="search-btn">
+              <button onclick="return showSearchData(); search()" >🔍 Search Flights</button>
+            </div>
+          </div>
+        </section>
+        <p id="para"></p> 
+      </div>
+    </section>
+
+
+
+    <div class="table" cellspacing="2">
+      <table border="1">
+        <thead>
+          <th>Departure Destination</th>
+          <th>Departure Date</th>
+          <th>Departure Time</th>
+          <th>Arrival Destination</th>
+          <th>Arrival Date</th>
+          <th>Arrival Time</th>
+          
+          <th>PRICE</th>
+          <th>Distance</th>
+          <th>Booking</th>
+
+        </thead>
+        <tbody id="Display2"></tbody>
+      </table>
+    </div>
+
+   <section class="Advertise">
+  <h2 class="advertise-heading">Popular Destinations 🌍</h2>
+  <div class="cards">
+    <div class="card box1">
+      <div class="overlay">
+        <h3>Paris</h3>
+        <p>City of Lights 🇫🇷</p>
+      </div>
+    </div>
+    <div class="card box2">
+      <div class="overlay">
+        <h3>Dubai</h3>
+        <p>Luxury in the Sky 🏙️</p>
+      </div>
+    </div>
+    <div class="card box3">
+      <div class="overlay">
+        <h3>Maldives</h3>
+        <p>Tropical Paradise 🌴</p>
+      </div>
+    </div>
+    <div class="card box4">
+      <div class="overlay">
+        <h3>New York</h3>
+        <p>The City That Never Sleeps 🗽</p>
+      </div>
+    </div>
+    <div class="card box5">
+      <div class="overlay">
+        <h3>Tokyo</h3>
+        <p>Future Meets Tradition 🏯</p>
+      </div>
+    </div>
+    <div class="card box6">
+      <div class="overlay">
+        <h3>Goa</h3>
+        <p>Beaches & Chill 🏖️</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <footer>
+      <div class="footer">
+        <div class="subfooter">
+          <div class="rowFooter1"><br><br>
+            <div class="footerhead">
+              <b> MakeMyTrip</b><br /><br>
+
+              About Us, Investor Relations, Careers, Sustainability, MMT
+              Foundation, Legal Notices, CSR Policy & Committee, myPartner -
+              Travel Agent Portal, List your hotel, Partners- Redbus, Partners-
+              Goibibo, Advertise with Us, Holiday-Franchise. <br /><br />
+
+              <b>About the Site</b><br /><br />
+
+              Customer Support, MMT Black Loyalty Program, Payment Security,
+              Privacy Policy, Cookie Policy, User Agreement, Terms of Service,
+              Franchise Offices, Make A Payment, Work From Home, Escalation
+              Channel Product Offering <br /><br />
+
+              Flights, International Flights, Charter Flights, Hotels,
+              International Hotels, Homestays and Villas, Activities, Holidays
+              In India, International Holidays, Book Hotels From UAE, myBiz for
+              Corporate Travel, Book Online Cabs, Book Bus Tickets, Book Train
+              Tickets, Cheap Tickets to India, Book Flights From US, Book
+              Flights From UAE, Trip Planner, Forex Card, Buy Foreign Currency,
+              Travel Insurance, Travel Insurance for Schengen Visa, Travel
+              Insurance for Asia, Travel Insurance Thailand, Travel Insurance
+              For UAE, Travel Insurance For Indonesia, Travel Insurance For
+              Vietnam, Travel Insurance For Europe, Travel Insurance For USA,
+              Travel Insurance for Singapore, Travel Insurance for Malaysia,
+              Travel Insurance for Sri Lanka, Travel Insurance for United
+              Kingdom, Travel Insurance for Canada, Gift Cards, Gift, Wedding
+              Gift, Anniversary Gift, Birthday Gift, Diwali Gift, Valentines
+              Gift, Farewell Gift, Christmas Gift, New Year Gift, Trip Ideas,
+              Travel Blog, PNR Status, MakeMyTrip Advertising Solutions, One Way
+              Cab, Travel Credit Card Quick Links
+            
+            <br /><br />
+
+            Flights Discount Coupons, Domestic Airlines, Indigo Airlines, Air
+            Asia, SpiceJet, Air India, Air India Express, New Delhi Mumbai
+            Flights, Pune Delhi Flights, Delhi Chennai Flights, Delhi Guwahati
+            Flights, Mumbai Varanasi Flights, Guwahati Delhi Flights, Goa Delhi
+            Flights, Delhi Goa Flights, Delhi Chennai Flights Visa Offerings
+            <br /><br />
+
+            Australia Visa, Austria Visa, Azerbaijan Visa, Bangladesh Visa,
+            Bahrain Visa, Cambodia Visa, China Visa, Czech Republic Visa, Dubai
+            - UAE Visa, Egypt Visa, Finland Visa, France Visa, Georgia Visa,
+            Germany Visa, Greece Visa, Hong Kong Visa, Iceland Visa, Indonesia
+            Visa, Ireland Visa, Italy Visa, Japan Visa, Kenya Visa, Malaysia
+            Visa, Morocco Visa, Netherlands Visa, New Zealand Visa, Norway Visa,
+            Portugal Visa, Qatar Visa, Russia Visa, Singapore Visa, South Africa
+            Visa, South Korea Visa, Spain Visa, Sri Lanka Visa, Sweden Visa,
+            Switzerland Visa, Thailand Visa, United Kingdom - UK Visa,
+            Uzbekistan Visa, Vietnam Visa <br /><br />
+            <b> Important Links</b><br /><br />
+
+            Cheap Flights, Flight Status, Kumbh Mela, Domestic Airlines,
+            International Airlines, Indigo, Spicejet, Air Asia, Air India,
+            Indian Railways, Trip Ideas, Beaches, Honeymoon Destinations,
+            Romantic Destinations, Popular Destinations, Resorts In Udaipur,
+            Resorts In Munnar, Villas In Lonavala, Hotels in Thailand, Villas In
+            Goa, Domestic Flight Offers, International Flight Offers, UAE Flight
+            Offers, USA, UAE, Saudi Arabia, UK, Oman
+            <br /><br />
+            <b>Corporate Travel</b>
+            <br /><br />
+            Business Travel, Corporate Travel, Corporate Travel Management,
+            Corporate Travel Solution, Corporate Hotel Booking, Corporate Flight
+            Booking, Expense Management, Corporate Expense Management, GST on
+            Hotel Rooms, GST on Flight Tickets, Business Travel for SME, GST
+            Invoice for International flights, GST Invoice for Bus, GST on Train
+            Tickets, T&E (Travel & Expense), myBiz - Best Business Travel
+            Platform, GST Invoice for Corporate Travel, myBiz for Small
+            Business, Free cancellation on International Flights <br /><br />
+            <br /><br />
+            </div>
+            <table>
+
+              <tr>
+                <br />
+                <td>
+                  <b> <span style="font-size: x-large;"> Q - How do I make a flight booking on MakeMyTrip? </span></b><br>
+                  <br />
+                  A: You can book a flight on MakeMyTrip in five easy steps:
+                  Head over to the MakeMyTrip flight booking page, Enter your
+                  departure and arrival destinations, Select your air travel
+                  dates, Choose from our wide range of cheap flights based on
+                  your airfare preferences, Click on ‘Book Now’ and your air
+                  flight booking is done. Alternatively, you can also use the
+                  MakeMyTrip app for your flight ticket booking. Download the
+                  MakeMyTrip app, Put in the details i.e. date of journey,
+                  departure and arrival destinations, travel class of your
+                  choice, Select on your best comfortable option and click on
+                  'Book Now'.
+                </td>
+                <br />
+                <td>
+                  <b><span style="font-size: x-large;">Q - Can I avail domestic flight offers on MakeMyTrip?</span></b><br>
+                  <br />
+                  A: Of course, you can. While making domestic flight bookings,
+                  you can avail any special offer that is active at that time.
+                  In accordance with the offer selected, a listing of eligible
+                  cheapest flights would show up on your screen. You can then
+                  apply the price filter and click on the downwards arrow,
+                  following which budget-friendly flights would start showing up
+                  in ascending order from the top (lowest price on top). <br>
+                </td>
+              </tr> <br>
+              <tr>
+                <br />
+              <td> <b><span style="font-size: x-large;"> Q - How can I avail budget air tickets on MakeMyTrip?</span> </b> <br><br> A: It’s
+                super-easy to avail budget airfare while booking your cheap
+                flight tickets on MakeMyTrip. Just select the ‘Price’ filter
+                once the available flight options are displayed and adjust
+                according to your convenience. On the MakeMyTrip app, you can
+                select the downward arrow, which will show the lowest airfare at
+                the top and continue downward in ascending order.</td>
+                <br /><br />
+
+                <b> <br>
+                <td> <br> <b> <span style="font-size: x-large;">Q - Why could I not avail the flight booking offers at the
+                  time of checkout?</span></b
+                ><br /><br />
+                A: MakeMyTrip makes use of a world-class real-time reservation
+                database to list airfare and availability. As dynamic changes in
+                airfare take place, or the available flight tickets sell out,
+                the database reflects the changes in real-time. Hence, we
+                suggest, you double-check online flight booking prices when
+                purchasing flight tickets, as the airfare might have been
+                dynamically updated since you first selected the air travel
+                dates or planned your itinerary.</td> <br>
+                <br /><br />
+              </tr>
+            </table>
+          </div>
+          <div class="copywrite"></div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Vanta.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.clouds.min.js"></script>
+    <script>
+      VANTA.CLOUDS({
+        el: ".container",
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 500,
+        minWidth: 200.0,
+        cloudColor: 0xc5be9c, // deep sky blue
+      });
+    </script>
+    <script>
+VANTA.CLOUDS2({
+  el: ".search-card",
+  mouseControls: true,
+  touchControls: true,
+  gyroControls: false,
+  minHeight: 200.00,
+  minWidth: 200.00,
+  scale: 1.00,
+  cloudColor: 0x226f,
+  speed: 2.40,
+  texturePath: "./gallery/noise.png"
+})
+</script>
+
+    <!-- AOS -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- Connection of other file -->
+    <script src="../Auth/Auth.js"></script>
+
+
+    <!-- SWEET ALERT -->
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

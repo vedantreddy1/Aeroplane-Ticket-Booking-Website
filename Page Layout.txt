@@ -1,0 +1,177 @@
+Flight Booking System – Home Page Layout
+
+
+
+1️⃣ Header Section
+
+Purpose: Navigation + Branding
+Contains:
+
+Logo (top-left)
+
+Navigation links (Home, Book Flight, My Bookings, Offers, Contact)
+
+Login / Signup button (top-right)
+
+🧭 Example layout:
+
+[ ✈️ FlyHigh ]   [ Home | Book Flight | My Bookings | Offers | Contact ]   [ Login ]
+
+
+
+
+
+2️⃣ Hero / Main Banner Section
+
+Purpose: The first visual impression and main booking area
+Contains:
+
+Background image (airport, airplane, or sky)
+
+A short tagline → “Fly Anywhere, Anytime ✈️”
+
+A flight search form:
+
+From
+
+To
+
+Departure Date
+
+Return Date
+
+Number of Passengers
+
+“Search Flights” button
+
+🧳 Example layout:
+
+[ Find Your Flight ✈️ ]
+From: [____]   To: [____]
+Depart: [____]   Return: [____]
+Passengers: [__]   [ Search Flights ]
+
+
+
+
+
+
+3️⃣ Popular Destinations / Offers
+
+Purpose: To showcase deals and destinations
+Contains:
+
+3–6 cards or images of cities with prices
+
+Optional “View All Deals” button
+
+🗺️ Example layout:
+
+[🔥 Popular Destinations]
+---------------------------------
+| Paris  ₹30,000 | Dubai  ₹25,000 | Delhi  ₹3,000 |
+---------------------------------
+
+
+
+
+
+4️⃣ Services / Why Choose Us
+
+Purpose: Build trust by showing key features
+Contains:
+
+Icons or small cards with titles like:
+
+24×7 Customer Support
+
+Secure Payment
+
+Easy Cancellation
+
+Real-Time Flight Tracking
+
+🧩 Example layout:
+
+[💡 Why Choose FlyHigh]
+------------------------------------------
+| 🛫 Fast Booking | 💳 Secure Payment | 📞 24x7 Support |
+------------------------------------------
+
+
+
+
+5️⃣ Testimonials (Optional)
+
+Purpose: Adds social proof and trust
+Contains:
+
+2–3 short user reviews or ratings
+
+💬 Example layout:
+
+[ What Our Customers Say ]
+---------------------------------
+| ⭐⭐⭐⭐ “Best booking experience!” |
+| ⭐⭐⭐⭐⭐ “Cheap and easy to use.” |
+---------------------------------
+
+
+
+
+6️⃣ Newsletter / Subscribe (Optional)
+
+Purpose: Collect user emails for offers
+Contains:
+
+Small form → “Subscribe for flight deals”
+
+Email input + Subscribe button
+
+
+
+
+
+
+7️⃣ Footer
+
+Purpose: Information and links
+Contains:
+
+Company info
+
+Contact details
+
+Social media icons
+
+Copyright
+
+🦶 Example layout:
+
+------------------------------------------
+© 2025 FlyHigh Airlines | Privacy | Terms
+Follow us: [Facebook] [Instagram] [Twitter]
+------------------------------------------
+
+
+PROJECTS:
+
+calculator
+
+roll the dice_
+calender 
+mini calender
+form validation
+
+Anagram program
+Penagram
+
+spread operator
+destructuring
+
+
+
+
+
+LIBERARY
+Sweet Alert
